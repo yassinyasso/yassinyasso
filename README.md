@@ -16,7 +16,14 @@
 
 ## 📋 About Me
 
-I am a **Researcher and Technical Intelligence Specialist** focused on autonomous AI systems, offensive security automation, and next-generation intelligence architectures. My work bridges cutting-edge AI research with practical enterprise security and scalable intelligence platforms.
+I am a **Researcher and Technical Intelligence Specialist** focused on autonomous AI systems, offensive security automation, and next-generation intelligence architectures. My work bridges cutting-edge LLM technology with real-world security challenges, building autonomous agents that can analyze, plan, and execute complex security operations at scale.
+
+**What I Do:**
+- 🎯 Design and build autonomous AI systems that operate independently
+- 🔴 Create AI-powered security tools for vulnerability discovery and exploitation
+- 🧠 Develop distributed intelligence systems and memory architectures
+- 📊 Engineer swarm intelligence engines for predictive analytics
+- 🛡️ Research AI security hardening and adversarial robustness
 
 **Research Focus:**
 - 🤖 **Autonomous Agents**: Self-directed AI systems for security operations, intelligence gathering, and complex problem-solving
